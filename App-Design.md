@@ -4,7 +4,13 @@ This app does not require authentication.
 
 Boards can contain multiple columns, title, has public/private visibility.
 
+A board can have potentially a large amount of columns and cards.
+
+A column would need a position value, to determine how to order the columns accordingly.
+
 A card can only be in a column at a time, contains title and body.
+
+A card would also need a position value, to determine the order of the card.
 
 A "user" can vote on a card only once.
 
